@@ -1,3 +1,18 @@
+# Store Examples for projects
+
+The examples below are to provide suggestions and inspiration for designing
+your own redux store shapes.
+
+**There is not only one correct way to implement your Redux store shape.**
+
+Please feel free to deviate if it makes sense to you for your project.
+
+**Only implement slices of state as you need it.** Most of these examples are
+designed with 3+ features. Pick the parts you as you implement that feature.
+
+## AirBnb Store Shape:
+
+```js
 store = {
   session: {},
   spots: {
@@ -69,3 +84,4 @@ store = {
     },
   },
 };
+```
